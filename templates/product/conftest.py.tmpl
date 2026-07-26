@@ -1,0 +1,8 @@
+"""{{PRODUCT_NAME}} 产品级 pytest 扩展。"""
+
+import pytest
+
+
+@pytest.fixture
+def product_test_data_prefix():
+    return "autotest_{{PRODUCT_KEY}}_"

@@ -1,0 +1,42 @@
+product:
+  key: "example-system"
+  name: "示例系统"
+  directory: "example-system-tests"
+
+environment:
+  default: "uat"
+  config_directory: "config/example-system"
+  login_method: "token_or_ui_login"
+
+fixtures:
+  api:
+    primary: "api_client"
+    scope: "function"
+  ui:
+    primary: "logged_in_page"
+    scope: "function"
+  database:
+    primary: "db_connection"
+    scope: "session"
+
+directories:
+  knowledge: "example-system-tests/knowledge"
+  fixtures: "example-system-tests/fixtures"
+  api_design: "example-system-tests/api-design-doc"
+  sandbox: "example-system-tests/sandbox-testcase"
+  regression: "example-system-tests/regression-tests"
+  reports: "reports/example-system"
+
+rules:
+  preparation_required: true
+  separate_preparation_file: true
+  source_reference_required: false
+  data_cleanup_required: true
+  promote_high_value_cases_to_regression: true
+
+pre_check:
+  checks:
+    - "API 连通性"
+    - "数据库连通性（如适用）"
+    - "版本和功能是否部署"
+    - "测试数据是否就绪"

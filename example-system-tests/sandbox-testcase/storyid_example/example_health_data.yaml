@@ -1,0 +1,4 @@
+health_endpoint: "/health"
+accepted_status_codes:
+  - 200
+  - 204

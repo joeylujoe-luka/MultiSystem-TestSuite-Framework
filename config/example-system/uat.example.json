@@ -1,0 +1,22 @@
+{
+  "api": {
+    "base_url": "https://uat.example.com",
+    "timeout": 30,
+    "headers": {
+      "Authorization": "<填写测试环境令牌>"
+    }
+  },
+  "database": {
+    "host": "<填写数据库地址>",
+    "port": 3306,
+    "username": "<填写用户名>",
+    "password": "<填写密码>",
+    "database": "<填写数据库名>"
+  },
+  "ui": {
+    "base_url": "https://uat.example.com",
+    "login_url": "https://uat.example.com/login",
+    "username": "<填写测试账号>",
+    "password": "<填写测试密码>"
+  }
+}

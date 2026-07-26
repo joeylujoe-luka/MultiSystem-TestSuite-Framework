@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Test outputs
+allure-results/
+allure-report/
+reports/
+logs/
+*.log
+traces/
+videos/
+screenshots/
+test-results/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Real environment configuration
+config/**/*.json
+!config/**/*.example.json
+!config/**/README.md
+
+# Browser state and credentials
+*_state.json
+user_data/
+.playwright-mcp/
+.playwright-cli/

@@ -1,0 +1,35 @@
+product:
+  key: "{{PRODUCT_KEY}}"
+  name: "{{PRODUCT_NAME}}"
+  directory: "{{PRODUCT_DIRECTORY}}"
+
+environment:
+  default: "uat"
+  config_directory: "config/{{PRODUCT_KEY}}"
+  login_method: "configure_me"
+
+fixtures:
+  api:
+    primary: "api_client"
+    scope: "function"
+  ui:
+    primary: "logged_in_page"
+    scope: "function"
+  database:
+    primary: "db_connection"
+    scope: "session"
+
+directories:
+  knowledge: "{{PRODUCT_DIRECTORY}}/knowledge"
+  fixtures: "{{PRODUCT_DIRECTORY}}/fixtures"
+  api_design: "{{PRODUCT_DIRECTORY}}/api-design-doc"
+  sandbox: "{{PRODUCT_DIRECTORY}}/sandbox-testcase"
+  regression: "{{PRODUCT_DIRECTORY}}/regression-tests"
+  reports: "reports/{{PRODUCT_KEY}}"
+
+rules:
+  preparation_required: true
+  separate_preparation_file: true
+  source_reference_required: true
+  data_cleanup_required: true
+  promote_high_value_cases_to_regression: true
